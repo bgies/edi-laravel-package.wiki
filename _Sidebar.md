@@ -1,1 +1,1 @@
-Custom Sidebar
+Home https://github.com/bgies/edi-laravel-package/wiki
