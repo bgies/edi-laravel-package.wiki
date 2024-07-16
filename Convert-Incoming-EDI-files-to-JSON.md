@@ -1,0 +1,3 @@
+EDI-Laravel converts EDI Files to JSON as step 1 of reading all EDI files. While it is possible to convert EDI files to other formats, it would be a tremendous amount of work, and converting to JSON is easy. Plus, converting from JSON to other formats is relatively easy too. 
+
+![Image of EDI File read manually by EDI-Laravel](https://edishack.com/images/Article%20Media/EDI-Laravel-ReadFileScreenshot.png)
